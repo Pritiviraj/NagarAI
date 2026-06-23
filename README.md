@@ -134,7 +134,7 @@ Earn **10 Civic Points** for every report submitted and **5 points** per upvote 
 
 ---
 
-## 👨‍💻 Built By
+## 👨‍💻 Built By ~ Pritiviraj Murthy Pechetty
 
 Built solo in 7 days for the Vibe2Ship Hackathon by Coding Ninjas x Google for Developers.
 
