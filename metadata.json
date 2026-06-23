@@ -1,0 +1,6 @@
+{
+  "name": "NagarAI",
+  "description": "A civic issue reporting web app where users can report community problems like potholes, broken streetlights, or water leakages. It uses Gemini Vision to show type, severity, and responsible department, displaying all on a list and map.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
